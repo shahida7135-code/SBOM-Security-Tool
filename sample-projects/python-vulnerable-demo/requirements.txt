@@ -1,0 +1,11 @@
+# Legacy E-Commerce Backend Service Dependencies
+# NOTE: Intentionally contains pinned legacy versions with published CVEs for security audit evaluation
+requests==2.19.0
+urllib3==1.26.4
+Flask==0.12.2
+Jinja2==2.10.1
+Pillow==8.2.0
+PyYAML==5.3.1
+cryptography==3.3.2
+click==7.1.2
+Werkzeug==0.16.1

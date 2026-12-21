@@ -1,0 +1,16 @@
+{
+  "name": "legacy-cloud-portal-api",
+  "version": "1.0.0",
+  "description": "Legacy microservice with known security vulnerabilities for evaluation",
+  "main": "server.js",
+  "dependencies": {
+    "express": "4.16.0",
+    "lodash": "4.17.15",
+    "axios": "0.21.1",
+    "jsonwebtoken": "8.5.1",
+    "minimist": "1.2.0"
+  },
+  "devDependencies": {
+    "mocha": "8.0.1"
+  }
+}
